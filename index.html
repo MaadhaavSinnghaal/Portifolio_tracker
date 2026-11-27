@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio Tracker</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="root">
+    <div class="watermark">₹</div>
+    <div class="header">
+      <div>
+        <p class="eyebrow">Live Portfolio</p>
+        <h1 class="title display">Holdings</h1>
+        <div class="live"><span class="dot"></span><span id="statusText">Not yet updated</span></div>
+      </div>
+      <div class="summary">
+        <div class="total-value mono" id="totalValue">₹0.00</div>
+        <div class="total-pnl mono" id="totalPnl">—</div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn-primary" id="toggleForm">+ Add holding</button>
+      <button id="refreshBtn">↻ Refresh now</button>
+    </div>
+    <div class="error" id="errorBox"></div>
+    <div class="form" id="form">
+      <div class="field"><label>Symbol</label><input id="fSymbol" placeholder="RELIANCE" /></div>
+      <div class="field"><label>Exchange</label>
+        <select id="fExchange"><option value="NSE">NSE</option><option value="BSE">BSE</option><option value="US">US</option></select>
+      </div>
+      <div class="field"><label>Quantity</label><input id="fQty" type="number" placeholder="10" /></div>
+      <div class="field"><label id="priceLabel">Buy price (₹)</label><input id="fPrice" type="number" placeholder="0.00" /></div>
+      <div class="field"><label>Buy date</label><input id="fDate" type="date" /></div>
+      <div class="form-submit"><button class="btn-primary" id="addBtn">Add to portfolio</button></div>
+    </div>
+    <div class="empty" id="emptyState">No holdings yet. Add a stock you already own to start tracking it live.</div>
+    <div class="list" id="list"></div>
+    <div class="footer-note">
+      Prices proxied through the local PHP backend, refreshed every 90s. US holdings are converted to
+      INR at the current USD/INR rate — invested value uses today's rate too, so pure currency movement
+      since your buy date isn't split out separately from stock performance.
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
