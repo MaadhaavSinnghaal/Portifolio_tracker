@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio Tracker
 
 A live INR portfolio tracker for Indian (NSE/BSE) and US stocks, backed by Twelve Data.
@@ -50,3 +51,7 @@ live:
 - Twelve Data's free tier is rate-limited (~8 credits/minute, 800/day; each
   symbol costs one credit per refresh). The app refreshes every 90 seconds —
   a large number of holdings may need a longer interval or a paid plan.
+=======
+# Portifolio_tracker
+A Portfolio Tracker web application that helps users manage, monitor, and analyze their investments in one place. Track portfolio performance, manage assets, and gain insights into your financial growth through a simple and intuitive interface.
+>>>>>>> 10f7731aef503aa82a2882d1f2ad7fe08d2e2305
